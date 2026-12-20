@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="متتبع عطلة الشتاء لمدة 14 يوماً">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Winter Reset | عطلة الشتاء</title>
+</head>
+<body>
+<header class="top">
+  <div><div class="eyebrow">14 DAYS · YOUR RESET</div><h1>عطلة الشتاء <span>2026</span></h1><p>خطوة صغيرة كل يوم تصنع فرقاً كبيراً.</p></div>
+  <div class="mark">✦</div>
+</header>
+<main>
+  <nav class="tabs">
+    <button class="tab active" data-tab="today">اليوم</button>
+    <button class="tab" data-tab="plan">البرنامج</button>
+    <button class="tab" data-tab="stats">التقدم</button>
+  </nav>
+  <section id="today" class="panel active">
+    <div class="datebar"><button id="prevDay" aria-label="اليوم السابق">‹</button><div><small id="dayLabel">اليوم 1 من 14</small><h2 id="dateTitle">يومك يبدأ الآن</h2></div><button id="nextDay" aria-label="اليوم التالي">›</button></div>
+    <div class="hero-card">
+      <div class="hero-top"><span>إنجاز اليوم</span><strong id="percent">0%</strong></div>
+      <div class="progress"><i id="dayProgress"></i></div>
+      <p id="motivation">ابدأ بالأهم، واستمر بهدوء.</p>
+    </div>
+    <div class="section-head"><div><small>DAILY CHECKLIST</small><h3>مهام اليوم</h3></div><span id="count" class="pill">0 / 9</span></div>
+    <div id="tasks" class="task-list"></div>
+    <div class="note-card"><b>تذكير اليوم</b><p>لا تدع مهمة فائتة تفسد يومك. أكمل ما تستطيع، ثم ابدأ من جديد غداً.</p></div>
+  </section>
+  <section id="plan" class="panel">
+    <div class="section-head"><div><small>YOUR ROUTINE</small><h2>الروتين اليومي</h2></div></div>
+    <div id="schedule" class="schedule"></div>
+    <div class="note-card"><b>قاعدة الصلاة والنوم</b><p>الفجر في المسجد ثم العودة للنوم حتى نحو 08:00. عدّل بقية الفترات حسب مواقيت الصلاة في سطيف، واستهدف 7–9 ساعات نوم.</p></div>
+    <div class="section-head"><div><small>14-DAY ROADMAP</small><h3>خطة الأسبوعين</h3></div></div>
+    <div class="week-card"><b>الأسبوع الأول · إعادة السيطرة</b><p>حصر المواد، ترتيب الأولويات، وفهم الدروس المتراكمة.</p><div class="week-grid" id="weekOne"></div></div>
+    <div class="week-card"><b>الأسبوع الثاني · التثبيت والإنجاز</b><p>تعميق الفهم، حل التمارين، وإنهاء مشروع ويب صغير.</p><div class="week-grid" id="weekTwo"></div></div>
+  </section>
+  <section id="stats" class="panel">
+    <div class="section-head"><div><small>YOUR CONSISTENCY</small><h2>حصيلة التقدم</h2></div></div>
+    <div class="stats-grid">
+      <div class="stat"><small>إجمالي المهام المكتملة</small><strong id="totalDone">0</strong></div>
+      <div class="stat"><small>متوسط الالتزام</small><strong id="average">0%</strong></div>
+      <div class="stat"><small>أيام بدأت فيها</small><strong id="daysStarted">0</strong></div>
+      <div class="stat"><small>أيام مكتملة</small><strong id="daysDone">0</strong></div>
+    </div>
+    <div class="section-head"><div><small>DAILY OVERVIEW</small><h3>إنجاز كل يوم</h3></div></div>
+    <div id="bars" class="bars"></div>
+    <button id="reset" class="danger">إعادة ضبط بيانات العطلة</button>
+    <p class="smallprint">تُحفظ بياناتك على هذا الجهاز فقط، ولا تحتاج إلى حساب.</p>
+  </section>
+</main>
+<footer>WINTER RESET <span>·</span> صمّم لتتقدم، لا لتضغط على نفسك.</footer>
+<script src="app.js"></script>
+</body></html>
